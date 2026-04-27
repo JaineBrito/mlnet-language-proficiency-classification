@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mlnet-language-proficiency-classification-console")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e864b8241e6d48d080922858688647630d7261c1")]
 [assembly: System.Reflection.AssemblyProductAttribute("mlnet-language-proficiency-classification-console")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mlnet-language-proficiency-classification-console")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

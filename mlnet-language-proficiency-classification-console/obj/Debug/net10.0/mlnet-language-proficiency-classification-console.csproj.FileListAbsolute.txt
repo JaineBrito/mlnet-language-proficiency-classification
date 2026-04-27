@@ -157,3 +157,4 @@ C:\mlnet-language-proficiency-classification\mlnet-language-proficiency-classifi
 C:\mlnet-language-proficiency-classification\mlnet-language-proficiency-classification-console\obj\Debug\net10.0\mlnet-language-proficiency-classification-console.genruntimeconfig.cache
 C:\mlnet-language-proficiency-classification\mlnet-language-proficiency-classification-console\obj\Debug\net10.0\ref\mlnet-language-proficiency-classification-console.dll
 C:\mlnet-language-proficiency-classification\mlnet-language-proficiency-classification-console\bin\Debug\net10.0\perfil_aluno_idiomas.csv
+c:\mlnet-language-proficiency-classification\mlnet-language-proficiency-classification-console\obj\Debug\net10.0\mlnet-language-proficiency-classification-console.sourcelink.json
